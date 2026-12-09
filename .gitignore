@@ -1,0 +1,16 @@
+# 依赖与构建产物（本插件零构建、无运行时依赖；这些规则防止误提交）
+node_modules/
+
+# 测试与探测输出：属于本机证据，不进仓库
+*.out.txt
+
+# 本机工具与临时目录
+._tmp/
+.ploop/
+.ploop-gate/
+
+# 编辑器 / 系统
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

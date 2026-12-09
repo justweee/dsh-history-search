@@ -1,0 +1,14 @@
+- insert:
+    - id: ploop-history-search
+      name: 'ploop-history-search'
+      config:
+        # 会话归档根目录；留空则用 <home>/.dsh/sessions
+        sessionsRoot: ''
+        # 每个会话最多返回几条命中片段
+        perSessionHits: 3
+        # 一次查询最多返回多少个会话
+        limit: 40
+        # 单条记录参与匹配的最大字符数（避免超长工具输出拖慢检索）
+        maxRecordChars: 8000
+        # 是否默认把工具输出纳入检索
+        includeToolOutput: true

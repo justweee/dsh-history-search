@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "History search",
+    "description": "Read-only full-text search across every local session archive: a resident sidebar entry and a full-page panel with CJK-friendly substring matching.",
+    "detail": "docs/DETAIL.md"
+  }
+}
